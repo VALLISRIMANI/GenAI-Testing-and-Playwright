@@ -1,0 +1,73 @@
+Apply Black Box Testing Techniques
+
+Objective: Design test data for EP + BVA
+
+Find data for NAME, EMAL, PASSWORD
+
+Assume Requirements:
+Field 			Minimum 											Maximum
+
+First Name 		1 character											25 characters
+Last Name		1 character											25 characters
+Email			1 character, 1 digit, '@', '.', organization code 	30 characters
+Password		6 characters										25 characters
+
+1. EP - First Name
+Invalid -> empty field
+Valid -> V, A, VALLI, VALLI SRI MANI, 
+
+2. EP - Last Name
+Invalid -> empty field
+Valid -> G, B, Chennu, Bhavana
+
+3. EP - Email
+Invalid -> empty field, mani, mani@gmail
+Valid -> mani@gmail.com, 23A81A0522@sves.org.in
+
+4. EP - Password
+Invalid -> empty field, 1, 12, 123, valli
+Valid -> Vallisrimani, 123456, 12345678, Valli@24
+
+1. BVA - First Name 
+Minimum - 1: ' '
+Minimum: V
+Minimum + 1: VA
+Maximum - 1: VALLISRIMANIBHAVANABHAVY
+Maximum: VALLISRIMANIBHAVANABHAVYA
+Maximum + 1: VALLISRIMANIBHAVANABHAVYAV
+
+2. BVA - Last Name 
+Minimum - 1: ' '
+Minimum: G
+Minimum + 1: GU
+Maximum - 1: GUDAPATICHENNUGORRELAGU
+Maximum: GUDAPATICHENNUGORRELAGUD
+Maximum + 1: GUDAPATICHENNUGORRELAGUDA
+
+3. BVA - Email
+Minimum - 1: ' '
+Minimum: a
+Minimum + 1: a1
+Maximum - 1: mani123456789012@sves.org.i
+Maximum: mani123456789012@sves.org.in
+Maximum + 1: mani123456789012@sves.org.in1
+
+4. BVA - Password
+Minimum - 1: 12345
+Minimum: 123456
+Minimum + 1: 1234567
+Maximum - 1: Vallisrimani12345678901
+Maximum: Vallisrimani123456789012
+Maximum + 1: Vallisrimani1234567890123
+
+Checkout – Decision Table
+
+| Condition / Action   | Rule 1           | Rule 2           | Rule 3            | Rule 4            | Rule 5              | Rule 6              | Rule 7              | Rule 8              |
+| -------------------- | ---------------- | ---------------- | ----------------- | ----------------- | ------------------- | ------------------- | ------------------- | ------------------- |
+| Minimum Order > 999  | YES              | YES              | YES               | YES               | NO                  | NO                  | NO                  | NO                  |
+| Valid Coupon Code    | YES              | YES              | NO                | NO                | YES                 | YES                 | NO                  | NO                  |
+| UPI                  | YES              | NO               | YES               | NO                | YES                 | NO                  | YES                 | NO                  |
+| COD                  | NO               | YES              | NO                | YES               | NO                  | YES                 | NO                  | YES                 |
+| Cards                | NO               | NO               | NO                | NO                | NO                  | NO                  | NO                  | NO                  |
+| **Discount Applied** | YES              | YES              | NO                | NO                | NO                  | NO                  | NO                  | NO                  |
+| **Message Shown**    | Discount applied | Discount applied | Apply coupon code | Apply coupon code | Minimum Order > 999 | Minimum Order > 999 | Minimum Order > 999 | Minimum Order > 999 |

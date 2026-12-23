@@ -1,2 +1,0 @@
-print("HELLO,", "VALLISRIMANI GUDAPATI!")
-print("23A81A0522")

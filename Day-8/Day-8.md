@@ -47,3 +47,5 @@ Policy:
 - The application must use professional and simple english
 - The application must answer only college-related questions.
 - If information is unavailable, the application should respond with "Information not available."
+
+[Task Completion File](https://docs.google.com/spreadsheets/d/1exzzQb-niV-1UOtUoqn6nlha6ONE7_rqVtb5ta6SbyI/edit?usp=sharing)

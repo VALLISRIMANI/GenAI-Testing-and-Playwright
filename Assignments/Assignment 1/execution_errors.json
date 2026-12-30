@@ -1,0 +1,10 @@
+[
+    {
+        "test_id": "TC003",
+        "error": "Missing field: 'expected_keyword'"
+    },
+    {
+        "test_id": "TC007",
+        "error": "Response must be a string"
+    }
+]

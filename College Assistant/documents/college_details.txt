@@ -1,0 +1,88 @@
+## Sri Vasavi Engineering College (SVEC)
+
+Established in **2001** by the Sri Vasavi Educational Society, **Sri Vasavi Engineering College (SVEC)** marks its **Silver Jubilee (25 years)** of engineering education. The institution is approved by **AICTE**, permanently affiliated with **JNTU Kakinada**, recognized by **UGC** under Sections **2(f)** and **12(B)**, and has held **UGC Autonomous Status** since **2018**. It holds a **NAAC “A” Grade**, select **NBA-accredited** UG programs, and **five JNTU Kakinada-recognized research centers**.
+
+* **Campus Snapshot:** ~5,000 enrolled students; over 30,000 alumni nurtured across West and East Godavari districts.
+* **Location:** Pedatadepalli, Tadepalligudem, West Godavari District, Andhra Pradesh – 534101
+* **Phone:** 08818-284355
+* **Email:** principal@srivasaviengg.ac.in
+* **Copyright:** © 2026 Sri Vasavi Engineering College. All rights reserved.
+
+---
+
+## Programs Offered
+
+### B.Tech Programs (4 Years / 8 Semesters — ₹77,200/year)
+
+| Program | Intake |
+| --- | --- |
+| Artificial Intelligence & Machine Learning | 180 |
+| Civil Engineering | 60 |
+| Computer Science & Engineering | 300 |
+| CSE (Artificial Intelligence) | 180 |
+| CSE (Data Science) | 60 |
+| Electrical & Electronics Engineering | 60 |
+| Electronics & Communication Engineering | 240 |
+| Electronics & Communication Technology | 60 |
+| Information Technology | 60 |
+| Mechanical Engineering | 60 |
+
+### M.Tech Programs (2 Years / 4 Semesters — ₹60,500/year)
+
+| Specialization | Intake |
+| --- | --- |
+| Artificial Intelligence & Machine Learning (CSE) | 18 |
+| Embedded Systems & VLSI (ECE) | 6 |
+| Power Electronics & Power Systems (EEE) | 6 |
+| Structural Engineering (Civil) | 6 |
+
+### MBA Program (2 Years / 4 Semesters — ₹51,800/year)
+
+| Program | Intake |
+| --- | --- |
+| Master of Business Administration | 120 |
+
+### Diploma Programs (3 Years / 6 Semesters — ₹25,000/year)
+
+| Program | Intake |
+| --- | --- |
+| Computer Engineering | 120 |
+| Electrical & Electronics Engineering | 60 |
+| Electronics & Communication Engineering | 120 |
+| Mechanical Engineering | 60 |
+
+*(Note: The admissions summary banners list 12 engineering programs, 4 M.Tech specializations, 4 diploma courses, and 5,000 enrolled students; the detailed B.Tech table above contains 10 listed branches.)*
+
+---
+
+## Academics & Regulations
+
+* **Sections & Resources:** Academic Calendars, Previous Question Papers, Regulations, Autonomous Section, JNTUK
+* **UG Regulations:** B.Tech V23, V20, V18
+* **PG Regulations:** M.Tech V21, V18; MBA V21, V18
+
+---
+
+## Results Updates
+
+* **Nov 25, 2026:** Postponement of B.Tech VI Sem Supple., B.Tech I Sem Mid-I, and B.Tech VII Sem Mid-II Exams (November 2026) *(listed twice in source)*
+* **Jul 23, 2026:** Postponement and Rescheduling of B.Tech II Semester (V23) Regular & Supplementary Examination (July 2026) — Engineering Graphics (V23MET01)
+* **Jun 25, 2026:** B.Tech I, II, III, IV, V, VI Sem and MBA I, II, III, IV Regular and Supple. Examinations (May 2026)
+
+---
+
+## Upcoming Events (as listed on page)
+
+1. **5-Day Offline FDP on AI Tools for Teaching, Learning and Research** — Jun 29 to Jul 3, 2026 (Jointly organized by Dept. of CSE, UCEK JNTUK Kakinada & Dept. of AI&ML, SVEC)
+2. **One-Week FDP on Basics of Quantum Computing with Optimization and Quantum Machine Learning** — Jun 22 to Jun 27, 2026 (Dept. of CSE, SVEC Autonomous)
+3. **One-Week FDP on Hands-on Training on Modern Engineering Workshop Practices** — Jun 22 to Jun 27, 2026 (Dept. of Mechanical Engineering, NBA-accredited)
+4. **3-Day Workshop on Data Management, Analysis and Visualization using MS Excel and Power BI** — Jun 22 to Jun 24, 2026 (SVEC with Dept. of Management Studies)
+5. **Associate Deans Recruitment** — Invitation to apply for Associate Dean positions
+6. **3-Day Faculty Induction Program on Teaching, Assessment and Academic Development** — Jun 17 to Jun 19, 2026 (IQAC)
+
+---
+
+## Quick Links & Portals
+
+* **Campus & Initiatives:** AICTE Idea Lab, ACE Club, GDG SVEC, Best Outgoing Student, Alumni
+* **Administration & Portals:** Consultancy Fee, Online Fee Payment, Grievance Cell, E_CAP, LMS Portal

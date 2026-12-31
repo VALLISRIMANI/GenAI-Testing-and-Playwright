@@ -1,0 +1,5 @@
+,query,expected_response,actual_response,context
+0,What is the admission process?,"Submit application form, Provide required documents, Pay fee.","The admission process starts from submitting the application process, provide documents, pay fee.",Admission require a complete form.
+1,What is the exam fee?,The exam fee is Rs. 1000,The exam fee is Rs. 1000,Exam fee is 1000.
+2,College reopening date?,College reopens after pongal holidays.,College reopens after june 12.,College reopens after pongal.
+3,CSE Course Fee?,"CSE Course Fee is Rs. 77,600.","CSE Course Fee is 1,00,000.","CSE Fee 77,600."
